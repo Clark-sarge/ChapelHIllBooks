@@ -18,7 +18,7 @@ export default function Footer() {
               Chapel Hill Bookkeeping
             </h3>
             <p className="text-muted-foreground text-sm leading-relaxed" data-testid="text-footer-tagline">
-              Professional bookkeeping services for small businesses in Chapel Hill and surrounding areas.
+              Professional bookkeeping services for small businesses across the United States.
             </p>
           </div>
 
@@ -77,7 +77,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2 text-muted-foreground">
                 <MapPin className="h-4 w-4" />
-                <span data-testid="text-footer-location">Chapel Hill, NC</span>
+                <span data-testid="text-footer-location">Northcentral Pennsylvania</span>
               </li>
             </ul>
           </div>
@@ -105,7 +105,7 @@ export default function Footer() {
 
         <div className="pt-8 border-t border-border text-center">
           <p className="text-sm text-muted-foreground" data-testid="text-footer-copyright">
-            © {new Date().getFullYear()} Chapel Hill Bookkeeping. All rights reserved. Proudly serving Chapel Hill and surrounding areas.
+            © {new Date().getFullYear()} Chapel Hill Bookkeeping. All rights reserved. Proudly serving businesses across the United States.
           </p>
         </div>
       </div>

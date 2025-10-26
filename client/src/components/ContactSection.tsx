@@ -182,7 +182,7 @@ export default function ContactSection() {
                     <div>
                       <h3 className="font-semibold text-foreground mb-1">Service Area</h3>
                       <p className="text-muted-foreground" data-testid="text-location">
-                        Chapel Hill and surrounding areas
+                        Serving businesses across the United States
                       </p>
                     </div>
                   </div>

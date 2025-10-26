@@ -12,16 +12,16 @@ export default function AboutSection() {
             </h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p data-testid="text-about-p1">
-                With years of experience serving small businesses in Chapel Hill and the surrounding areas, we understand the challenges you face in managing your finances while running your business.
+                Based in northcentral Pennsylvania with years of experience serving small businesses across the United States, we understand the challenges you face in managing your finances while running your business.
               </p>
               <p data-testid="text-about-p2">
                 Our mission is simple: provide accurate, reliable bookkeeping services that give you peace of mind and the financial clarity you need to make informed business decisions.
               </p>
               <p data-testid="text-about-p3">
-                As QuickBooks certified professionals, we stay current with the latest accounting software and best practices. We're not just about numbers—we're about building relationships and helping local businesses thrive.
+                As QuickBooks certified professionals, we stay current with the latest accounting software and best practices. We're not just about numbers—we're about building relationships and helping businesses thrive nationwide.
               </p>
               <p data-testid="text-about-p4">
-                Whether you're just starting out or looking to streamline your existing bookkeeping processes, we're here to provide personalized support tailored to your unique needs.
+                Whether you're just starting out or looking to streamline your existing bookkeeping processes, we're here to provide personalized support tailored to your unique needs, no matter where your business is located.
               </p>
             </div>
           </div>

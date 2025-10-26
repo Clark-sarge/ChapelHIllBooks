@@ -28,7 +28,7 @@ export default function TestimonialsSection() {
             What Our Clients Say
           </h2>
           <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto" data-testid="text-testimonials-subtitle">
-            Trusted by small businesses throughout Chapel Hill
+            Trusted by small businesses nationwide
           </p>
         </div>
 

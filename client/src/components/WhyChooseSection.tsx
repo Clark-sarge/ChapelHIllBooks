@@ -3,8 +3,8 @@ import { CheckCircle, Heart, Clock, Award, Users, MapPin } from "lucide-react";
 const benefits = [
   {
     icon: MapPin,
-    title: "Local Chapel Hill Expertise",
-    description: "We understand the unique needs of small businesses in Chapel Hill and surrounding areas. Our local knowledge means personalized service that fits your community.",
+    title: "Small Business Expertise",
+    description: "We understand the unique needs of small businesses across the United States. Our expertise means personalized service tailored to your specific business requirements.",
   },
   {
     icon: Award,
@@ -32,7 +32,7 @@ export default function WhyChooseSection() {
             Why Choose Chapel Hill Bookkeeping
           </h2>
           <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto" data-testid="text-why-subtitle">
-            Trusted by local businesses for reliable, professional bookkeeping services
+            Trusted by businesses nationwide for reliable, professional bookkeeping services
           </p>
         </div>
 
