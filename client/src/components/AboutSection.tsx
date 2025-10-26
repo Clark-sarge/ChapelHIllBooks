@@ -1,5 +1,5 @@
 import { Card } from "@/components/ui/card";
-import aboutImage from "@assets/stock_images/professional_busines_52f211cc.jpg";
+import aboutImage from "@assets/AmyHeadshot_1761477916003.png";
 
 export default function AboutSection() {
   return (
