@@ -139,7 +139,7 @@ export default function ContactSection() {
                     <div>
                       <h3 className="font-semibold text-foreground mb-1">Phone</h3>
                       <p className="text-muted-foreground" data-testid="text-phone">
-                        (919) 555-0123
+                        570-441-9422
                       </p>
                     </div>
                   </div>
