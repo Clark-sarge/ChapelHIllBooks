@@ -4,13 +4,13 @@ import { Quote } from "lucide-react";
 const testimonials = [
   {
     quote: "Chapel Hill Bookkeeping transformed how we manage our finances. Their attention to detail and responsiveness have been invaluable to our small business.",
-    author: "Sarah Johnson",
-    business: "Local Cafe Owner",
+    author: "Bill Newman",
+    business: "Local Restaurant Owner",
   },
   {
     quote: "Professional, reliable, and always available when we need them. They've made tax season so much less stressful for our company.",
-    author: "Michael Chen",
-    business: "Retail Store Manager",
+    author: "Josh Newton",
+    business: "Small Business Manager",
   },
   {
     quote: "The QuickBooks setup and training they provided was exactly what we needed. Now our financial records are organized and easy to understand.",
