@@ -153,7 +153,7 @@ export default function ContactSection() {
                     <div>
                       <h3 className="font-semibold text-foreground mb-1">Email</h3>
                       <p className="text-muted-foreground" data-testid="text-email">
-                        info@chapelhillbookkeeping.com
+                        info@chapelhillbooks.com
                       </p>
                     </div>
                   </div>

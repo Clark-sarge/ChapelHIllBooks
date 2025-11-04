@@ -73,7 +73,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2 text-muted-foreground">
                 <Mail className="h-4 w-4" />
-                <span data-testid="text-footer-email">info@chapelhillbookkeeping.com</span>
+                <span data-testid="text-footer-email">info@chapelhillbooks.com</span>
               </li>
               <li className="flex items-center gap-2 text-muted-foreground">
                 <MapPin className="h-4 w-4" />
