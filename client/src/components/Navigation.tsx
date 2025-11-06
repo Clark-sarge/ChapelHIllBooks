@@ -41,7 +41,7 @@ export default function Navigation() {
       <nav className="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between">
         <button
           onClick={() => scrollToSection("home")}
-          className="hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2"
+          className="flex items-center gap-3 hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2"
           data-testid="link-home"
         >
           <img 
@@ -49,6 +49,9 @@ export default function Navigation() {
             alt="Chapel Hill Bookkeeping" 
             className="h-12 w-auto"
           />
+          <span className="text-xl md:text-2xl font-bold text-foreground">
+            Chapel Hill Bookkeeping
+          </span>
         </button>
 
         <div className="hidden md:flex items-center gap-1">
