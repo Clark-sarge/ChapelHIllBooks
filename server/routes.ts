@@ -25,7 +25,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
       `;
 
       const { data, error } = await resend.emails.send({
-        from: 'Chapel Hill Bookkeeping <onboarding@resend.dev>',
+        from: 'Chapel Hill Bookkeeping <info@chapelhillbooks.com>',
         to: 'info@chapelhillbooks.com',
         replyTo: email,
         subject: `New Contact Form Submission from ${name}`,
