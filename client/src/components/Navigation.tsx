@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
+import logoImage from "@assets/Chapel Hill Bookkeeping retro logo_1762391164204.jpg";
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -40,10 +41,14 @@ export default function Navigation() {
       <nav className="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between">
         <button
           onClick={() => scrollToSection("home")}
-          className="text-xl md:text-2xl font-semibold text-foreground hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2"
+          className="hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2"
           data-testid="link-home"
         >
-          Chapel Hill Bookkeeping
+          <img 
+            src={logoImage} 
+            alt="Chapel Hill Bookkeeping" 
+            className="h-12 w-auto"
+          />
         </button>
 
         <div className="hidden md:flex items-center gap-1">
