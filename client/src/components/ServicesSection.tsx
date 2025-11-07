@@ -1,5 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Calculator, FileText, TrendingUp, DollarSign, ClipboardCheck, Briefcase } from "lucide-react";
+import { Calculator, FileText, TrendingUp, DollarSign, ClipboardCheck } from "lucide-react";
 
 const services = [
   {
@@ -26,11 +26,6 @@ const services = [
     icon: ClipboardCheck,
     title: "Accounts Reconciliation",
     description: "Regular bank and credit card reconciliation to catch errors and prevent fraud.",
-  },
-  {
-    icon: Briefcase,
-    title: "Payroll Services",
-    description: "Accurate payroll processing and reporting to keep your employees paid on time.",
   },
 ];
 
