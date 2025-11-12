@@ -1,0 +1,10 @@
+# robots.txt for Chapel Hill Bookkeeping
+User-agent: *
+Allow: /
+Sitemap: https://chapelhillbooks.com/sitemap.xml
+
+# Block common bots that don't respect robots.txt
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: DotBot
+Crawl-delay: 10
