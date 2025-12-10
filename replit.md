@@ -115,9 +115,10 @@ Preferred communication style: Simple, everyday language.
 **Structured Data (JSON-LD)**
 - Schema.org ProfessionalService markup for search engines
 - Complete service catalog with all 5 services defined as structured offers
-- Email contact information included
+- Email and telephone (570-441-9422) contact information included
 - Geographic targeting (Pennsylvania, serving United States nationwide)
 - Service types and descriptions included for rich search results
+- FAQPage schema with 6 questions for FAQ rich results in Google
 
 **Search Engine Files**
 - `robots.txt`: Allows all search engine crawlers with sitemap reference
@@ -132,7 +133,17 @@ Preferred communication style: Simple, everyday language.
   4. QuickBooks Setup
   5. Accounts Reconciliation
 
-**Recent Updates (November 12, 2025)**
+**Recent Updates (December 10, 2025)**
+- Added FAQ section with 6 questions about bookkeeping services
+- Added FAQPage JSON-LD schema for Google rich results
+- Enhanced service descriptions with keyword-rich, multi-sentence content
+- Optimized Google Fonts - trimmed to only Inter font for better page speed
+- Added lazy loading and dimensions to profile image for Core Web Vitals
+- Updated H1 heading to "Small Business Bookkeeping Services Nationwide"
+- Added telephone number to ProfessionalService schema
+- Updated sitemap.xml with FAQ section and current timestamps
+
+**Previous Updates (November 12, 2025)**
 - Removed Payroll Services from service offerings
 - Added value proposition to About section emphasizing profit optimization through actionable data
 - Implemented comprehensive SEO optimization for search visibility
