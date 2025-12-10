@@ -25,10 +25,10 @@ export default function HeroSection() {
 
       <div className="relative z-10 max-w-4xl mx-auto px-4 md:px-8 text-center">
         <h1 className="text-5xl md:text-6xl lg:text-7xl font-semibold text-white mb-6" data-testid="text-hero-title">
-          Professional Bookkeeping Services for Your Business
+          Small Business Bookkeeping Services Nationwide
         </h1>
         <p className="text-lg md:text-xl text-white/90 leading-relaxed mb-8 max-w-2xl mx-auto" data-testid="text-hero-description">
-          Let us handle your books so you can focus on growing your business. Accurate, reliable bookkeeping services tailored for small businesses.
+          Expert bookkeeping for small businesses across the United States. From monthly bookkeeping to QuickBooks setup, we provide accurate, reliable financial services so you can focus on growing your business.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Button
