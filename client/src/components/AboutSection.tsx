@@ -30,8 +30,11 @@ export default function AboutSection() {
           <div className="flex justify-center">
             <img
               src={profileImage}
-              alt="Professional bookkeeper"
+              alt="Chapel Hill Bookkeeping - Professional bookkeeper serving small businesses nationwide"
               className="w-full max-w-md rounded-md"
+              width={400}
+              height={400}
+              loading="lazy"
               data-testid="img-profile"
             />
           </div>
