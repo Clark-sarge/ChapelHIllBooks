@@ -133,6 +133,12 @@ Preferred communication style: Simple, everyday language.
   4. QuickBooks Setup
   5. Accounts Reconciliation
 
+**GitHub Pages Migration & Custom Domain Setup**
+- Migrated codebase from Replit/local folder to GitHub (`https://github.com/Clark-sarge/ChapelHIllBooks`).
+- Configured GitHub Actions workflow (`.github/workflows/deploy.yml`) to build static frontend assets with Vite and deploy to GitHub Pages.
+- Connected custom domain `https://chapelhillbooks.com` (and `www.chapelhillbooks.com`) via Namecheap DNS and enabled Enforce HTTPS on GitHub Pages.
+- **Future Task:** Connect the contact form (`client/src/components/ContactSection.tsx`) to `info@chapelhillbooks.com` using Web3Forms (`https://api.web3forms.com/submit`) so submissions work on static GitHub Pages hosting.
+
 **Recent Updates (December 10, 2025)**
 - Added FAQ section with 6 questions about bookkeeping services
 - Added FAQPage JSON-LD schema for Google rich results
