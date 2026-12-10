@@ -7,7 +7,8 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Mail, Phone, Clock, MapPin } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { useMutation } from "@tanstack/react-query";
-import { apiRequest } from "@/lib/queryClient";
+
+const WEB3FORMS_ACCESS_KEY = "44f08545-171b-4690-9ab8-fc918cecdc0e";
 
 export default function ContactSection() {
   const { toast } = useToast();
@@ -17,12 +18,35 @@ export default function ContactSection() {
     phone: "",
     businessType: "",
     message: "",
+    botcheck: false,
   });
 
   const contactMutation = useMutation({
     mutationFn: async (data: typeof formData) => {
-      const response = await apiRequest("POST", "/api/contact", data);
-      return await response.json();
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `New Inquiry from ${data.name} - Chapel Hill Bookkeeping`,
+          from_name: "Chapel Hill Bookkeeping Website",
+          name: data.name,
+          email: data.email,
+          phone: data.phone || "Not provided",
+          businessType: data.businessType || "Not provided",
+          message: data.message,
+          botcheck: data.botcheck,
+        }),
+      });
+
+      const result = await response.json();
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || "Failed to send message");
+      }
+      return result;
     },
     onSuccess: () => {
       toast({
@@ -35,6 +59,7 @@ export default function ContactSection() {
         phone: "",
         businessType: "",
         message: "",
+        botcheck: false,
       });
     },
     onError: () => {
@@ -79,6 +104,18 @@ export default function ContactSection() {
             </CardHeader>
             <CardContent>
               <form onSubmit={handleSubmit} className="space-y-6">
+                <input
+                  type="checkbox"
+                  name="botcheck"
+                  className="hidden"
+                  style={{ display: "none" }}
+                  tabIndex={-1}
+                  autoComplete="off"
+                  checked={formData.botcheck}
+                  onChange={(e) =>
+                    setFormData({ ...formData, botcheck: e.target.checked })
+                  }
+                />
                 <div className="space-y-2">
                   <Label htmlFor="name">Name *</Label>
                   <Input
@@ -87,6 +124,7 @@ export default function ContactSection() {
                     value={formData.name}
                     onChange={handleChange}
                     required
+                    minLength={2}
                     data-testid="input-name"
                   />
                 </div>
@@ -132,6 +170,7 @@ export default function ContactSection() {
                     value={formData.message}
                     onChange={handleChange}
                     required
+                    minLength={10}
                     rows={5}
                     placeholder="Tell us about your bookkeeping needs..."
                     data-testid="input-message"

@@ -24,13 +24,9 @@ Chapel Hill Bookkeeping is a single-page marketing website built with React, Typ
   - Added `client/public/CNAME` for `chapelhillbooks.com`.
   - Updated Namecheap DNS `A` records (`@` -> `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and `CNAME` record (`www` -> `clark-sarge.github.io.`), while preserving existing Namecheap Private Email `MX` records.
   - Provisioned SSL certificate and enabled **Enforce HTTPS** on GitHub Pages.
-
-## Future Tasks
-
-- [ ] **Connect Contact Form via Web3Forms:**
-  - Generate a Web3Forms Access Key for `info@chapelhillbooks.com` at [https://web3forms.com](https://web3forms.com).
-  - Update `client/src/components/ContactSection.tsx` to submit form data (`name`, `email`, `phone`, `businessType`, `message`, plus honeypot spam check) to `https://api.web3forms.com/submit` instead of the legacy Express `/api/contact` endpoint.
-  - Test and verify email delivery on the live site (`https://chapelhillbooks.com`).
+- [x] **Connected Contact Form via Web3Forms:**
+  - Configured Web3Forms Access Key for `info@chapelhillbooks.com`.
+  - Updated `client/src/components/ContactSection.tsx` to submit form data (`name`, `email`, `phone`, `businessType`, `message`, plus honeypot spam check) directly to `https://api.web3forms.com/submit`.
 
 ## Local Development
 
